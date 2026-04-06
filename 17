@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viwsport" content="width=device-width, initial-scale=1.0">
+    <h1>Formulário<h1>
+<body>
+<head>
+<table border="1">
+    <thead>
+          <tr>
+             <th>Nome:<th>
+<form action="mahito:seu.email@seuemail.com" method="post">
+    <label for="name-usuario">
+    <input type="text" name="nome-usuario" id="=nome-usuario" size="40"
+    maxlength="30" value="" placeholder="Digite seu nome">
+          <tr>
+             <th>E-mail pessoal:</th>
+<form action="" method="get">
+    <label for="email-pessoal">
+    <input type="text" name="email-pessoal" id="email-pessoal" size="40"
+    maxlength="30" value="" placeholder="">
+          <tr>
+             <th>E-mail(patter):</th> 
+
+<body>
+<html>
